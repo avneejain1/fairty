@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#5B3FE0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="description" content="Fairty — everyone brings one thing, everyone pays the same.">
+<title>Fairty — Fair party planning</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="stage">
+  <div class="phone">
+    <div class="statusbar"><span id="clock">9:41</span><span class="sb-icons">●●● ᯤ ▮</span></div>
+    <main id="app" class="app"></main>
+    <nav id="tabbar" class="tabbar hidden">
+      <button data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Parties</span></button>
+      <button data-tab="create" class="tab-plus"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span>New</span></button>
+      <button data-tab="join"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg><span>Join</span></button>
+      <button data-tab="profile"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Profile</span></button>
+    </nav>
+    <div id="toast" class="toast"></div>
+    <div id="sheet" class="sheet-wrap"><div class="sheet" id="sheetBody"></div></div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
